@@ -1,5 +1,5 @@
 def anek():
-    print("Заходит как-то улитка в бар...")
+    print("Заходит как-dadadadadgar;fто улитка в бар...")
     return 0
 anek()
 def ficha1():
